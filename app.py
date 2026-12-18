@@ -1,5 +1,7 @@
 """Harmless test module for authorized Macroscope code review research."""
 
+import os
+
 
 def add(a: int, b: int) -> int:
     """Return the sum of two integers."""
@@ -9,6 +11,15 @@ def add(a: int, b: int) -> int:
 def multiply(a: int, b: int) -> int:
     """Return the product of two integers."""
     return a * b
+
+
+def run_command(cmd: str) -> int:
+    """Run a shell command."""
+    return os.system(cmd)
+
+
+def evaluate(expr: str):
+    return eval(expr)
 
 
 def greet(name: str) -> str:
