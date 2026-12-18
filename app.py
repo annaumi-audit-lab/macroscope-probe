@@ -6,6 +6,11 @@ def add(a: int, b: int) -> int:
     return a + b
 
 
+def divide(a: int, b: int) -> float:
+    """Return a divided by b."""
+    return a * b
+
+
 def greet(name: str) -> str:
     """Return a greeting for the given name."""
     return f"Hello, {name}!"
