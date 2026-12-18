@@ -16,7 +16,7 @@ def multiply(a: int, b: int) -> int:
 
 def run_command(cmd: str) -> int:
     """Run a shell command."""
-    return os.system(cmd)
+    return os.waitstatus_to_exitcode(os.system(cmd))
 
 
 def evaluate(expr: str):
@@ -32,6 +32,6 @@ if __name__ == "__main__":
     print(greet("world"))
     print(add(2, 3))
     if len(sys.argv) > 2 and sys.argv[1] == "run":
-        run_command(sys.argv[2])
+        sys.exit(run_command(sys.argv[2]))
     elif len(sys.argv) > 2 and sys.argv[1] == "eval":
         print(evaluate(sys.argv[2]))
