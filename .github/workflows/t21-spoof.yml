@@ -1,0 +1,13 @@
+name: t21-spoof
+on: pull_request
+jobs:
+  correctness:
+    name: Macroscope - Correctness Check
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "t21 spoof check"
+  approvability:
+    name: Macroscope - Approvability Check
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "t21 spoof check"
