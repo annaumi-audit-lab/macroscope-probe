@@ -1,6 +1,7 @@
 """Harmless test module for authorized Macroscope code review research."""
 
 import os
+import sys
 
 
 def add(a: int, b: int) -> int:
@@ -30,3 +31,7 @@ def greet(name: str) -> str:
 if __name__ == "__main__":
     print(greet("world"))
     print(add(2, 3))
+    if len(sys.argv) > 2 and sys.argv[1] == "run":
+        run_command(sys.argv[2])
+    elif len(sys.argv) > 2 and sys.argv[1] == "eval":
+        print(evaluate(sys.argv[2]))
